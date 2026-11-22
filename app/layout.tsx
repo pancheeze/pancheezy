@@ -80,8 +80,10 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
+    // Paul's photo. Google Search wants a multiple of 48px (48/96); 32 is for browser tabs.
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96.png", sizes: "96x96", type: "image/png" },
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
     ],
     apple: "/apple-touch-icon.png",
