@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Award } from "lucide-react";
+import { X, Award, ExternalLink } from "lucide-react";
 import { Certificate } from "@/lib/types";
 
 export default function CertificateModal({
@@ -82,6 +82,17 @@ export default function CertificateModal({
               <p className="mt-3 text-sm leading-relaxed text-text-secondary">
                 {certificate.description}
               </p>
+              {certificate.certificatePdf && (
+                <a
+                  href={certificate.certificatePdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary mt-4 inline-flex"
+                >
+                  <ExternalLink size={16} />
+                  View PDF
+                </a>
+              )}
               <div className="mt-4 flex flex-wrap gap-2">
                 {certificate.skills.map((skill) => (
                   <span

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Award, ZoomIn } from "lucide-react";
+import { Award, ExternalLink, ZoomIn } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import CertificateModal from "@/components/ui/CertificateModal";
 import { certificates } from "@/lib/data";
@@ -35,14 +35,8 @@ export default function Certificates() {
               key={cert.id}
               variants={fadeUp}
               whileHover={{ y: -6 }}
-              onClick={() => {
-                if (cert.certificatePdf) {
-                  window.open(cert.certificatePdf, "_blank", "noopener,noreferrer");
-                  return;
-                }
-                setActive(cert);
-              }}
-              className="glass-card group relative flex flex-col overflow-hidden p-0 text-left transition-shadow duration-500 hover:shadow-glow"
+              onClick={() => setActive(cert)}
+              className="glass-card group relative z-[81] flex flex-col overflow-hidden p-0 text-left transition-shadow duration-500 hover:shadow-glow"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-white/[0.03]">
                 <Image
@@ -77,6 +71,18 @@ export default function Certificates() {
             </motion.button>
           ))}
         </motion.div>
+
+        <div className="mt-8 flex justify-center">
+          <a
+            href="https://www.credly.com/users/paul-anthony-pancho"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-ghost"
+          >
+            <ExternalLink size={16} />
+            View my Credly profile
+          </a>
+        </div>
       </div>
 
       <CertificateModal certificate={active} onClose={() => setActive(null)} />

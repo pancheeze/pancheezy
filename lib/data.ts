@@ -615,7 +615,7 @@ export const certificates: Certificate[] = [
     institution: "MongoDB, Inc.",
     year: "2026",
     description:
-      "Proof of Completion for successfully completing CRUD Operations on 12-15-2026.",
+      "Covers create, read, update, and delete (CRUD) operations in MongoDB. Issued by MongoDB, Inc. on December 15, 2026.",
     skills: [],
     image: "/certificates/mongodb/crud-operations.png",
     certificatePdf: "/certificates/mongodb/crud-operations.pdf",
@@ -626,7 +626,7 @@ export const certificates: Certificate[] = [
     institution: "MongoDB, Inc.",
     year: "2026",
     description:
-      "Proof of Completion for successfully completing Indexing Design Fundamentals on 12-18-2026.",
+      "Covers MongoDB indexing and index-design fundamentals. Issued by MongoDB, Inc. on December 18, 2026.",
     skills: [],
     image: "/certificates/mongodb/indexing-design-fundamentals.png",
     certificatePdf: "/certificates/mongodb/indexing-design-fundamentals.pdf",
@@ -637,7 +637,7 @@ export const certificates: Certificate[] = [
     institution: "MongoDB, Inc.",
     year: "2026",
     description:
-      "Proof of Completion for successfully completing MongoDB Node.js Developer Path on 12-18-2026.",
+      "A learning path for developing with Node.js and MongoDB. Issued by MongoDB, Inc. on December 18, 2026.",
     skills: [],
     image: "/certificates/mongodb/nodejs-developer-path.png",
     certificatePdf: "/certificates/mongodb/nodejs-developer-path.pdf",
