@@ -597,7 +597,7 @@ export const timeline: TimelineItem[] = [
   },
 ];
 
-// Add new certificates here; put their images in public/images/certificates/.
+// Add new certificates here; use their public asset paths for image and certificatePdf.
 export const certificates: Certificate[] = [
   {
     id: "ai-ml-seminar-2025",
@@ -608,6 +608,39 @@ export const certificates: Certificate[] = [
       "Certificate of Participation for a full-day Computer Society seminar on artificial intelligence and machine learning, held December 5, 2025.",
     skills: ["Artificial Intelligence", "Machine Learning"],
     image: "/images/certificates/ai-ml-seminar-2025.jpg",
+  },
+  {
+    id: "mongodb-crud-operations",
+    name: "CRUD Operations",
+    institution: "MongoDB, Inc.",
+    year: "2026",
+    description:
+      "Proof of Completion for successfully completing CRUD Operations on 12-15-2026.",
+    skills: [],
+    image: "/certificates/mongodb/crud-operations.png",
+    certificatePdf: "/certificates/mongodb/crud-operations.pdf",
+  },
+  {
+    id: "mongodb-indexing-design-fundamentals",
+    name: "Indexing Design Fundamentals",
+    institution: "MongoDB, Inc.",
+    year: "2026",
+    description:
+      "Proof of Completion for successfully completing Indexing Design Fundamentals on 12-18-2026.",
+    skills: [],
+    image: "/certificates/mongodb/indexing-design-fundamentals.png",
+    certificatePdf: "/certificates/mongodb/indexing-design-fundamentals.pdf",
+  },
+  {
+    id: "mongodb-nodejs-developer-path",
+    name: "MongoDB Node.js Developer Path",
+    institution: "MongoDB, Inc.",
+    year: "2026",
+    description:
+      "Proof of Completion for successfully completing MongoDB Node.js Developer Path on 12-18-2026.",
+    skills: [],
+    image: "/certificates/mongodb/nodejs-developer-path.png",
+    certificatePdf: "/certificates/mongodb/nodejs-developer-path.pdf",
   },
 ];
 

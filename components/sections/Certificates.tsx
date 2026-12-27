@@ -35,7 +35,13 @@ export default function Certificates() {
               key={cert.id}
               variants={fadeUp}
               whileHover={{ y: -6 }}
-              onClick={() => setActive(cert)}
+              onClick={() => {
+                if (cert.certificatePdf) {
+                  window.open(cert.certificatePdf, "_blank", "noopener,noreferrer");
+                  return;
+                }
+                setActive(cert);
+              }}
               className="glass-card group relative flex flex-col overflow-hidden p-0 text-left transition-shadow duration-500 hover:shadow-glow"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-white/[0.03]">

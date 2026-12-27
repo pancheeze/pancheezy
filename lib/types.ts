@@ -63,4 +63,16 @@ export interface Certificate {
   description: string;
   skills: string[];
   image: string;
+  certificatePdf?: string;
+}
+
+export interface MongoLearningCertificate {
+  id: string;
+  name: string;
+  group: "Learning path" | "Database modules";
+  institution: string;
+  completedAt: string;
+  credentialId: string;
+  image: string;
+  certificatePdf: string;
 }
