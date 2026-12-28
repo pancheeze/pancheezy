@@ -26,7 +26,7 @@ export const profile = {
   degree: "BS Information Technology",
   location: "Batangas, Philippines",
   // Empty fields are hidden on the site until they are filled in.
-  start: "2023 – Present",
+  start: "2023 – 2027 (expected)",
   background: "Tanauan Institute",
   major: "STEM · Consistent honor student",
   email: "paulanthonybucadpancho1122@gmail.com",
@@ -42,17 +42,17 @@ export const profile = {
   contactIntro:
     "I'm looking for a 500-hour onsite OJT in Batangas, Laguna or Metro Manila, starting around January 2027. If your company can sign a MOA with my university, I'd love to hear from you. I'm also happy to talk about projects and collaborations.",
   // Put the PDF in public/cv/ and set the path here; the Download CV button only shows when set.
-  cvUrl: "/cv/Paul-Anthony-Pancho-CV.pdf",
+  cvUrl: "/cv/Pancho_Paul_Anthony_CV.pdf",
   heroDescription:
     "BSIT student at the Polytechnic University of the Philippines building full-stack web and mobile apps that solve real problems — from the database to the interface people use.",
   aboutDescription: [
-    "I'm Paul, an IT student at PUP and a full-stack developer who likes owning an idea end to end: designing the database, writing the backend logic and APIs, and shipping a clean, responsive interface on top.",
-    "Most of my work is in PHP, MySQL and JavaScript, with C and C++ for the problem-solving side. Right now I'm lead programmer on our capstone, ChickDetect, a machine-learning app that screens chicken droppings for early signs of disease, and going deep on C++. I'm open to internships and to collaborating on projects that ship something useful.",
+    "I'm Paul, a 4th-year Information Technology student at PUP and a full-stack developer who likes owning a feature end to end: from the MySQL database and PHP backend to a responsive interface.",
+    "I am the lead programmer for our capstone, ChickDetect, an offline machine-learning app, and for a team e-commerce system. My work spans web and mobile development, with Flutter, TensorFlow Lite, PHP and JavaScript. I'm open to internships and collaborations.",
   ],
   // Short key/value lines shown in the About section.
   quickFacts: [
     ["currently", "building ChickDetect"],
-    ["learning", "C++ (deep dive)"],
+    ["leadership", "Chief Illustrator · The Searcher"],
     ["stack", "PHP · MySQL · JavaScript"],
     ["open_to", "internships & collaborations"],
     ["honors", "President's Lister (since 1st year)"],
@@ -106,7 +106,7 @@ export const skills: Skill[] = [
   { name: "Git", category: "Tools" },
   { name: "GitHub", category: "Tools" },
   { name: "Unity", category: "Tools" },
-  { name: "Photoshop", category: "Tools" },
+  { name: "Adobe Photoshop", category: "Tools" },
   { name: "Figma", category: "Tools" },
 ];
 
@@ -577,7 +577,7 @@ export const timeline: TimelineItem[] = [
   {
     id: "pup",
     icon: "university",
-    period: "2023 – Present",
+    period: "2023 – 2027",
     duration: "4th Year",
     title: "BS Information Technology Student",
     org: "Polytechnic University of the Philippines – Sto. Tomas Campus",
